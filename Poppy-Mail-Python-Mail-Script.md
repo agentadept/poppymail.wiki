@@ -1,0 +1,2 @@
+Welcome to the poppymail wiki!
+The Poppy Mail Project is inspired from <a href="http://micro.rodeo">Micro Rodeo Hyper-Blog</a> and is free for all to access script that provides ability to get POP3 [email](http://micro.rodeo/posts/description-of-email-technology/) from python! This communication method has greatly increased the speed and efficiency of written correspondence, replacing traditional paper mail. A typical email includes a sender, recipient, subject line, and message body.
